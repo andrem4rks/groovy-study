@@ -1,0 +1,3 @@
+teste de try-with-resources
+com
+groovy
